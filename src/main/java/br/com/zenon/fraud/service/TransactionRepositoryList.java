@@ -26,6 +26,11 @@ public class TransactionRepositoryList implements TransactionRepository {
             Objects.equals(transaction.origin().name(),costumerOriginName)).findFirst();
     }
 
+    @Override
+    public void save(Transaction transaction) {
+
+    }
+
     public void ReadAllLines(String fileName) {
         this.transactionIngestor = new TransactionIngestor(fileName);
         transactionIngestor.readAllLines();
